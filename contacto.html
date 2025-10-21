@@ -1,0 +1,89 @@
+<!--meter al menos un formulario-->
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacta conmigo</title>
+    <link rel="stylesheet" href="./css/main.css">
+</head>
+
+<body>
+    <header>
+        <div class="menu">
+            <nav>
+                <ul class="flex-container">
+                    <li><a href="./index.html">Inicio</a></li>
+                    <li><a href="./biografia.html">Biografía</a></li>
+                    <li><a href="./portfolio.html">Portfolio</a></li>
+                    <li><a href="./contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+
+        <div class="contenedor-contacto flex-container">
+            <div class="imagen-oficina">
+                <img src="./assets/img/oficina.jpg" alt="Oficina">
+            </div>
+
+            <div class="formulario-contacto">
+
+                <div class="titulo-formulario">
+                    <p>Puedes contactar conmigo en la oficina situada en la Calle Carlos VII, nº 18 o a través del
+                        siguiente formulario: </p>
+                </div>
+
+                <form action="#" method="post" enctype="multipart/form-data" target="_blank" autocomplete="on"
+                    novalidate name="formularioContacto" accept-charset="UTF-8" rel="noopener noreferrer">
+
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" required><br><br>
+                    <label for="nombre">Apellidos:</label>
+                    <input type="text" id="apellidos" name="apellidos" required><br><br>
+
+                    <label for="fecha">Fecha de nacimiento:</label>
+                    <input type="date" id="fecha" name="fecha"> <br><br>
+
+                    <label for="email">Correo Electrónico:</label>
+                    <input type="email" id="email" name="email" placeholder="ejemplo@dominio.com" required> <br><br>
+
+                    <label for="telefono">Teléfono:</label>
+                    <input type="tel" id="telefono" name="telefono" placeholder="666 666 666"> <br><br>
+
+                    <label for="consulta">Escribe tu consulta:</label>
+                    <textarea id="consulta" name="consulta" rows="5" cols="40"
+                        placeholder="Escribe aquí tu consulta"></textarea> <br><br>
+
+                    ¿Cómo quieres que contacte contigo?
+
+                    <label for="contacto-email"> <input type="checkbox" id="contacto-email" name="contacto-email"
+                            value="email">
+                        Por Email </label>
+                    <label for="contacto-telefono"> <input type="checkbox" id="contacto-telefono"
+                            name="contacto-telefono" value="telefono"> Por Teléfono </label>
+                    <label for="contacto-whatsapp"> <input type="checkbox" id="contacto-whatsapp"
+                            name="contacto-whatsapp" value="whatsapp"> Por Whatsapp </label> <br><br>
+
+                    <input type="submit" value="Enviar">
+                    <input type="reset" value="Reiniciar">
+
+                </form>
+            </div>
+        </div>
+
+        <div class="mapa"> <!--Insertado directamente desde google maps-->
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2399.2081638030186!2d-3.023464919527897!3d43.318076832455255!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd4e598f4cc2507d%3A0x7d7498c719229471!2sAv.%20de%20Carlos%20VII%2C%2018%2C%2048920%20Portugalete%2C%20Vizcaya!5e1!3m2!1ses!2ses!4v1760969224553!5m2!1ses!2ses"
+                width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </main>
+
+    <footer class=" footer-fijo">
+        <p>&copy; 2025 Sonia. Todos los derechos reservados.</p>
+    </footer>
+</body>

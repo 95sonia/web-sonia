@@ -1,0 +1,174 @@
+/*Web de Sonia Nseng - Octubre 2025*/
+
+/*ESTILOS GENERALES*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+}
+
+body {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+/*=====================================
+                768px
+=====================================*/
+@media screen and (min-width: 768px) {}
+
+/*=====================================
+                992px
+=====================================*/
+@media screen and (min-width: 992px) {}
+
+
+/*=====================================
+                1200px
+=====================================*/
+@media screen and (min-width: 1200px) {}
+
+
+
+.caja {
+    border: 1px solid black;
+    height: 400px;
+    margin: 30px;
+}
+
+.container {
+    width: 95%;
+    margin: 0 auto;
+}
+
+.flex-container {
+    display: flex;
+}
+
+.grid-container {
+    display: grid;
+}
+
+/*ESTILOS DE LA BARRA DE NAVEGACIÓN = MENÚ */
+
+header .menu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+    padding: 20px;
+    background-color: rgb(254, 168, 106);
+}
+
+header .menu nav ul {
+    flex-direction: row;
+    justify-content: center;
+    list-style: none;
+}
+
+header .menu nav ul li a {
+    padding: 15px;
+    margin: 5px;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    font-size: 1.3rem;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+
+.menu nav ul li a:hover {
+    color: white;
+}
+
+/*ESTILOS FOOTER*/
+
+.footer-fijo {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    height: 8%;
+    background-color: black;
+    padding: 10px;
+    text-align: center;
+    align-content: center;
+    color: white;
+}
+
+/* ESTILOS IMAGEN PARALLAX - INDEX */
+
+.parallax {
+    background-image: url(../assets/img/bosque.jpg);
+    height: 650px;
+    width: auto;
+    background-attachment: fixed;
+    background-position: bottom;
+    background-repeat: no-repeat;
+    background-size: cover;
+    align-content: center;
+}
+
+
+.saludo-inicial {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 30%;
+    width: 40%;
+    margin-left: 20px;
+    font-size: 2.7rem;
+    font-weight: bold;
+    background-color: white;
+    border-radius: 0 50px;
+}
+
+.saludo-inicial>p {
+    margin: 10px;
+    /*para separar los 2 parrafos del saludo*/
+}
+
+.cajas-index {
+    flex-direction: row;
+    height: 400px;
+    border-top: 5px solid rgb(11, 41, 12);
+    justify-content: center;
+    padding: 30px;
+    margin-bottom: 50px;
+
+}
+
+.cajas-index .caja1 {
+    text-align: center;
+    align-content: center;
+    line-height: 50px;
+    margin: 40px;
+    padding: 10px;
+}
+
+
+/* ESTILO DE LOS ICONOS DE FONT AWESOME INDEX*/
+.caja1 .fa-solid  {
+    font-size: 3rem;
+    color:  rgb(254, 168, 106);
+}
+
+/*ESTILOS PÁGINA DE CONTACTO*/
+
+.titulo-formulario {
+    margin-top: 100px;
+    /*porque al poner menú fixed queda por debajo y no se ve*/
+
+}
+
+.contenedor-contacto {
+    flex-direction: row;
+}
+
+.imagen-oficina img {
+    width: 50%;
+}
+
+.formulario-contacto {
+    width: 50%;
+}
