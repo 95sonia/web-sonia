@@ -1,40 +1,23 @@
 /*Web de Sonia Nseng - Octubre 2025*/
 
 /*ESTILOS GENERALES*/
+
+:root {
+    --primary-color: #3498db;
+    --secondary-color: #2ecc71;
+    --font-main: 'Poppins', sans-serif;
+}
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    -webkit-box-sizing: border-box;
-    -moz-box-sizing: border-box;
 }
 
 body {
-    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-}
-
-/*=====================================
-                768px
-=====================================*/
-@media screen and (min-width: 768px) {}
-
-/*=====================================
-                992px
-=====================================*/
-@media screen and (min-width: 992px) {}
-
-
-/*=====================================
-                1200px
-=====================================*/
-@media screen and (min-width: 1200px) {}
-
-
-
-.caja {
-    border: 1px solid black;
-    height: 400px;
-    margin: 30px;
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
 }
 
 .container {
@@ -109,15 +92,15 @@ header .menu nav ul li a {
     align-content: center;
 }
 
-
 .saludo-inicial {
     flex-direction: column;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: center;
     height: 30%;
-    width: 40%;
+    width: 50%;
     margin-left: 20px;
-    font-size: 2.7rem;
+    font-size: 2.5rem;
     font-weight: bold;
     background-color: white;
     border-radius: 0 50px;
@@ -135,7 +118,6 @@ header .menu nav ul li a {
     justify-content: center;
     padding: 30px;
     margin-bottom: 50px;
-
 }
 
 .cajas-index .caja1 {
@@ -146,11 +128,90 @@ header .menu nav ul li a {
     padding: 10px;
 }
 
-
 /* ESTILO DE LOS ICONOS DE FONT AWESOME INDEX*/
-.caja1 .fa-solid  {
+.caja1 .fa-solid {
     font-size: 3rem;
-    color:  rgb(254, 168, 106);
+    color: rgb(254, 168, 106);
+}
+
+/*ESTILOS BIOGRAFÍA*/
+
+.contenedor-biografia {
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 7rem;
+    width: 80%;
+    height: 90%;
+    margin: 150px auto;
+    padding: 0 20px;
+}
+
+.texto-biografia {
+    flex: 1;
+}
+
+.texto-biografia p {
+    margin-top: 25px;
+}
+
+.contenedor-biografia .imagen-biografia img {
+    width: 100%;
+    max-width: 350px;
+    border-radius: 40px;
+    object-fit: cover;
+    /*redimensiona img para que llene completamente el contenedor*/
+    vertical-align: middle;
+    /*alinea la mitad de la altura del elemento con la mitad de la altura de la línea base del elemento padre*/
+}
+
+.contenedor-biografia .texto-biografia {
+    line-height: 50px;
+    font-size: 1.6rem;
+    width: 100%;
+}
+
+/* ESTILOS PORTFOLIO */
+
+.contenedor-proyectos {
+    flex-direction: column;
+    align-items: center;
+    width: 70%;
+    margin: 80px auto;
+}
+
+.cuadricula-proyecto {
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    width: auto;
+    padding: 30px;
+    margin: 30px auto;
+}
+
+.imagen-proyecto img {
+    width: 80%;
+    height: auto;
+    border-radius: 50px;
+}
+
+.imagen-proyecto img:hover {
+    opacity: 70%;
+    border: solid 5px black;
+}
+
+.texto-proyecto {
+
+    padding: 15px;
+    font-size: 1.2rem;
+    line-height: 40px;
+    text-align: center;
+    width: 100%;
+}
+
+.cuadricula-proyecto h2 {
+    color: rgb(247, 119, 27);
+    text-align: center;
+    font-weight: bold;
 }
 
 /*ESTILOS PÁGINA DE CONTACTO*/
@@ -158,17 +219,63 @@ header .menu nav ul li a {
 .titulo-formulario {
     margin-top: 100px;
     /*porque al poner menú fixed queda por debajo y no se ve*/
-
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
 }
 
 .contenedor-contacto {
-    flex-direction: row;
-}
-
-.imagen-oficina img {
-    width: 50%;
+    margin: 20px;
 }
 
 .formulario-contacto {
-    width: 50%;
+    width: 100%;
+    margin: 50px;
+}
+
+::placeholder {
+    color: rgb(243, 130, 10);
+}
+
+
+/*MEDIA QUERIES*/
+/*=====================================
+                768px
+=====================================*/
+
+@media screen and (max-width: 768px) {
+
+    .saludo-inicial {
+        width: 100%;
+        margin: 0 auto;
+        align-content: center;
+        text-align: center;
+        border-radius: 0;
+    }
+
+    .cajas-index {
+        flex-direction: column;
+        height: auto;
+        width: 100%;
+        align-content: center;
+        margin: auto 20px;
+    }
+
+    .contenedor-proyectos {
+        flex-direction: column;
+    }
+
+    .cuadricula-proyecto {
+        flex-direction: column;
+        align-content: center;
+    }
+
+    .imagen-proyecto img {
+        width: 100%;
+    }
+
+    .formulario-contacto .titulo-formulario {
+        width: 90%;
+    }
+
 }
